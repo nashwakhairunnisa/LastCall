@@ -1,0 +1,168 @@
+.search-filter-card {
+  padding: 1.125rem 1.25rem;
+  margin-bottom: 1.5rem;
+  background-color: var(--color-cream-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.search-filter-main-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 1. Search Input */
+.search-input-wrapper {
+  position: relative;
+  min-width: 240px;
+  flex: 1 1 260px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.search-input {
+  padding-left: 2.35rem;
+  padding-right: 2.2rem;
+  height: 42px;
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  background-color: transparent;
+  padding: 0.2rem;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+}
+
+.search-clear-btn:hover {
+  color: var(--color-text-primary);
+  background-color: var(--color-cream-hover);
+}
+
+/* 2-4. Filter & Sort Selects */
+.filter-select-wrapper {
+  min-width: 160px;
+  flex: 1 1 170px;
+}
+
+.filter-select {
+  height: 42px;
+  cursor: pointer;
+}
+
+/* 5. View Mode Toggle */
+.view-mode-toggle {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-cream-base);
+  border: 1px solid var(--color-border-medium);
+  border-radius: var(--radius-md);
+  padding: 3px;
+  gap: 3px;
+  flex-shrink: 0;
+  height: 42px;
+}
+
+.view-mode-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  background: transparent;
+  transition: all var(--transition-fast);
+}
+
+.view-mode-btn:hover {
+  color: var(--color-text-primary);
+}
+
+.view-mode-btn.is-active {
+  background-color: var(--color-sage-primary);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Active Filter Info & Reset Row */
+.filter-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-subtle);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.filter-status-info {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.filter-info-icon {
+  color: var(--color-accent-orange);
+}
+
+.reset-filters-btn {
+  color: var(--color-accent-orange) !important;
+  font-size: var(--font-size-xs) !important;
+  padding: 0.2rem 0.5rem !important;
+}
+
+.reset-filters-btn:hover {
+  background-color: var(--color-orange-light) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .search-input-wrapper {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+
+  .filter-select-wrapper {
+    flex: 1 1 calc(50% - 0.5rem);
+    min-width: calc(50% - 0.5rem);
+  }
+
+  .view-mode-toggle {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-select-wrapper {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+
+  .view-mode-toggle {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .view-mode-btn {
+    flex: 1;
+  }
+}

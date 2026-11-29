@@ -1,0 +1,162 @@
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-cream-card);
+  transition: all var(--transition-fast);
+  user-select: none;
+  min-height: 130px;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.metric-card:focus-visible {
+  outline: 2px solid var(--color-sage-primary);
+  outline-offset: 2px;
+}
+
+.metric-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.metric-card-title {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.metric-card-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.metric-card-count {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.metric-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.metric-card-subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.metric-card-active-pill {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Variant: Neutral / Total */
+.metric-card-neutral .metric-card-icon {
+  color: var(--color-sage-primary);
+}
+.metric-card-neutral.is-active {
+  border-color: var(--color-sage-primary);
+  background-color: var(--color-sage-light);
+}
+.metric-card-neutral.is-active .metric-card-active-pill {
+  background-color: var(--color-sage-primary);
+  color: #fff;
+}
+
+/* Variant: Warning / Expiring Soon */
+.metric-card-warning .metric-card-title {
+  color: var(--color-orange-dark);
+}
+.metric-card-warning .metric-card-count {
+  color: var(--color-orange-dark);
+}
+.metric-card-warning .metric-card-icon {
+  color: var(--color-accent-orange);
+}
+.metric-card-warning .metric-card-subtitle {
+  color: var(--color-orange-dark);
+}
+.metric-card-warning:hover {
+  border-color: var(--color-orange-border);
+}
+.metric-card-warning.is-active {
+  border-color: var(--color-accent-orange);
+  background-color: var(--color-orange-light);
+  box-shadow: 0 0 0 1px var(--color-accent-orange);
+}
+.metric-card-warning.is-active .metric-card-active-pill {
+  background-color: var(--color-accent-orange);
+  color: #fff;
+}
+
+/* Variant: Danger / Expired */
+.metric-card-danger .metric-card-title {
+  color: var(--color-alert-dark);
+}
+.metric-card-danger .metric-card-count {
+  color: var(--color-alert-dark);
+}
+.metric-card-danger .metric-card-icon {
+  color: var(--color-alert-red);
+}
+.metric-card-danger .metric-card-subtitle {
+  color: var(--color-alert-dark);
+}
+.metric-card-danger:hover {
+  border-color: var(--color-alert-border);
+}
+.metric-card-danger.is-active {
+  border-color: var(--color-alert-red);
+  background-color: var(--color-alert-light);
+  box-shadow: 0 0 0 1px var(--color-alert-red);
+}
+.metric-card-danger.is-active .metric-card-active-pill {
+  background-color: var(--color-alert-red);
+  color: #fff;
+}
+
+/* Variant: Safe */
+.metric-card-safe .metric-card-title {
+  color: var(--color-sage-dark);
+}
+.metric-card-safe .metric-card-count {
+  color: var(--color-sage-dark);
+}
+.metric-card-safe .metric-card-icon {
+  color: var(--color-sage-primary);
+}
+.metric-card-safe .metric-card-subtitle {
+  color: var(--color-sage-dark);
+}
+.metric-card-safe:hover {
+  border-color: var(--color-sage-border);
+}
+.metric-card-safe.is-active {
+  border-color: var(--color-sage-primary);
+  background-color: var(--color-sage-light);
+  box-shadow: 0 0 0 1px var(--color-sage-primary);
+}
+.metric-card-safe.is-active .metric-card-active-pill {
+  background-color: var(--color-sage-primary);
+  color: #fff;
+}

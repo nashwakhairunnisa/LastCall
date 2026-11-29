@@ -1,0 +1,105 @@
+.item-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  background-color: var(--color-cream-card);
+  transition: all var(--transition-fast);
+  border-left-width: 4px;
+  position: relative;
+}
+
+.item-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Status Stripe Variants */
+.item-card-expired {
+  border-left-color: var(--color-alert-red);
+}
+
+.item-card-warning {
+  border-left-color: var(--color-accent-orange);
+}
+
+.item-card-safe {
+  border-left-color: var(--color-sage-primary);
+}
+
+.item-card-body {
+  margin-bottom: 1rem;
+}
+
+.item-card-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.item-card-title {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.35;
+  margin-bottom: 0.65rem;
+  word-break: break-word;
+}
+
+.item-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  margin-bottom: 0.65rem;
+}
+
+.item-card-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.meta-icon {
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+}
+
+.item-card-opened-row {
+  color: var(--color-sage-dark);
+}
+
+.item-card-notes {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  background-color: var(--color-cream-hover);
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-sm);
+  font-style: italic;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.item-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.item-calendar-btn:hover {
+  color: var(--color-sage-primary) !important;
+  background-color: var(--color-sage-light) !important;
+}
+
+.item-delete-btn:hover {
+  color: var(--color-alert-red) !important;
+  background-color: var(--color-alert-light) !important;
+}

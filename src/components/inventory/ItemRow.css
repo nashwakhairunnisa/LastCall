@@ -1,0 +1,131 @@
+.item-table-row {
+  transition: background-color var(--transition-fast);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.item-table-row:hover {
+  background-color: var(--color-cream-hover);
+}
+
+.item-table-row td {
+  padding: 0.95rem 1rem;
+  vertical-align: middle;
+  font-size: var(--font-size-sm);
+}
+
+/* 1. Status Indicator Column */
+.col-indicator {
+  width: 28px;
+  padding-right: 0 !important;
+  text-align: center;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+}
+
+.status-dot-expired {
+  background-color: var(--color-alert-red);
+  box-shadow: 0 0 0 2px var(--color-alert-light);
+}
+
+.status-dot-warning {
+  background-color: var(--color-accent-orange);
+  box-shadow: 0 0 0 2px var(--color-orange-light);
+}
+
+.status-dot-safe {
+  background-color: var(--color-sage-primary);
+  box-shadow: 0 0 0 2px var(--color-sage-light);
+}
+
+/* 2. Item Name & Notes Column */
+.col-name {
+  max-width: 280px;
+}
+
+.table-item-name {
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.3;
+}
+
+.table-item-notes {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  font-style: italic;
+  margin-top: 0.2rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 3. Category Column */
+.col-category {
+  white-space: nowrap;
+}
+
+/* 4. Expiry Date Column */
+.col-expiry {
+  white-space: nowrap;
+}
+
+.table-date-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.table-cell-icon {
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+}
+
+/* 5. Status Column */
+.col-status {
+  white-space: nowrap;
+}
+
+/* 6. Opened Date Column */
+.col-opened {
+  white-space: nowrap;
+}
+
+.table-opened-cell {
+  color: var(--color-sage-dark);
+}
+
+.table-text-muted {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+/* 7. Actions Column */
+.col-actions {
+  width: 120px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.table-actions-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+
+.table-calendar-btn:hover {
+  color: var(--color-sage-primary) !important;
+  background-color: var(--color-sage-light) !important;
+}
+
+.table-delete-btn:hover {
+  color: var(--color-alert-red) !important;
+  background-color: var(--color-alert-light) !important;
+}

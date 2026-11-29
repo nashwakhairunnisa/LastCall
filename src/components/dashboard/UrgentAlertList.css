@@ -1,0 +1,110 @@
+.urgent-alert-section {
+  background-color: var(--color-orange-light);
+  border: 1px solid var(--color-orange-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.urgent-alert-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.urgent-alert-icon {
+  color: var(--color-orange-dark);
+}
+
+.urgent-alert-title {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-orange-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.urgent-alert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.875rem;
+}
+
+.urgent-card {
+  background-color: var(--color-cream-card);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--color-orange-border);
+  transition: all var(--transition-fast);
+}
+
+.urgent-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.urgent-card-expired {
+  border-color: var(--color-alert-border);
+  border-left: 3px solid var(--color-alert-red);
+}
+
+.urgent-card-warning {
+  border-color: var(--color-orange-border);
+  border-left: 3px solid var(--color-accent-orange);
+}
+
+.urgent-card-main {
+  margin-bottom: 0.75rem;
+}
+
+.urgent-card-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  gap: 0.5rem;
+}
+
+.urgent-card-name {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 0.35rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.urgent-card-countdown {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.urgent-card-warning .urgent-card-countdown {
+  color: var(--color-orange-dark);
+}
+
+.urgent-card-expired .urgent-card-countdown {
+  color: var(--color-alert-dark);
+}
+
+.urgent-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.urgent-delete-btn:hover {
+  color: var(--color-alert-red) !important;
+}

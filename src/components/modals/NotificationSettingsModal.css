@@ -1,0 +1,131 @@
+/* NotificationSettingsModal.css */
+
+.notif-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Status Card */
+.notif-status-card {
+  background-color: var(--color-cream-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.notif-status-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.notif-status-title {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.notif-status-description {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.notif-status-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.notif-test-buttons-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Transparency & Architecture Callout */
+.notif-transparency-box {
+  background-color: #F0F4F8;
+  border: 1px solid #D0DBE5;
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.transparency-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #2D3E50;
+}
+
+.transparency-icon {
+  flex-shrink: 0;
+}
+
+.transparency-title {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  margin: 0;
+}
+
+.transparency-body {
+  font-size: var(--font-size-xs);
+  color: #4A5568;
+  line-height: 1.45;
+}
+
+.transparency-body p {
+  margin: 0;
+}
+
+.transparency-divider {
+  height: 1px;
+  background-color: #CBD5E0;
+  margin: 0.65rem 0;
+}
+
+.transparency-phase7-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  color: #2D3E50;
+}
+
+.transparency-phase7-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.transparency-phase7-note strong {
+  display: block;
+  font-size: var(--font-size-xs);
+  margin-bottom: 0.15rem;
+}
+
+.transparency-phase7-note span {
+  font-size: 0.7rem;
+  color: #4A5568;
+  line-height: 1.35;
+  display: block;
+}
+
+/* Footer Actions */
+.notif-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
